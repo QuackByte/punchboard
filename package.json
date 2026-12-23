@@ -98,7 +98,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "concurrently": "^10.0.7",
-    "electron": "^45.7.0",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.1",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
